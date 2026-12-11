@@ -1,0 +1,358 @@
+
+/* =====================================
+   1. ΒΑΣΙΚΕΣ ΡΥΘΜΙΣΕΙΣ
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F4F6FA;
+    color: #142D4E;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 500px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: #F4F6FA;
+    position: relative;
+    padding-bottom: 75px;
+}
+
+
+/* =====================================
+   2. ΔΙΑΧΕΙΡΙΣΗ ΟΘΟΝΩΝ
+===================================== */
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    padding-bottom: 30px;
+}
+
+.screen.active {
+    display: block;
+}
+
+
+/* =====================================
+   3. ΑΡΧΙΚΗ ΟΘΟΝΗ
+===================================== */
+
+.hero {
+    background: #142D4E;
+    color: white;
+    padding: 45px 24px 35px;
+    border-radius: 0 0 20px 20px;
+}
+
+.hero h1 {
+    font-size: 20px;
+    margin-bottom: 28px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #DCE5F0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.content {
+    padding: 24px;
+}
+
+.content > h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.content > p {
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   4. ΚΟΥΜΠΙΑ
+===================================== */
+
+.main-button {
+    display: block;
+    width: 100%;
+    min-height: 65px;
+    padding: 15px;
+    margin-top: 12px;
+    background: #FFFFFF;
+    color: #142D4E;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.main-button:hover {
+    background: #EAF0F8;
+}
+
+.main-button.primary {
+    background: #2563EB;
+    color: #FFFFFF;
+    border-color: #2563EB;
+}
+
+.main-button.primary:hover,
+.primary-button:hover {
+    background: #1D4ED8;
+}
+
+
+/* =====================================
+   5. ΕΣΩΤΕΡΙΚΕΣ ΟΘΟΝΕΣ
+===================================== */
+
+.page-header {
+    background: #142D4E;
+    color: white;
+    padding: 35px 24px 25px;
+    border-radius: 0 0 18px 18px;
+}
+
+.page-header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: #DCE5F0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   6. ΚΑΡΤΕΣ ΥΠΗΡΕΣΙΩΝ
+===================================== */
+
+.service-card,
+.contact-card {
+    background: #FFFFFF;
+    padding: 20px;
+    margin-bottom: 14px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+}
+
+.service-card h3,
+.contact-card h3 {
+    color: #142D4E;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.service-card p,
+.contact-card p {
+    color: #64748B;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.text-button {
+    margin-top: 14px;
+    padding: 10px 14px;
+    color: #2563EB;
+    background: #EFF6FF;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   7. ΦΟΡΜΑ ΥΠΟΣΤΗΡΙΞΗΣ
+===================================== */
+
+#support-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#support-form label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #142D4E;
+    margin-top: 8px;
+}
+
+#support-form input,
+#support-form select,
+#support-form textarea {
+    width: 100%;
+    padding: 14px;
+    background: white;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    color: #142D4E;
+    outline: none;
+}
+
+#support-form input:focus,
+#support-form select:focus,
+#support-form textarea:focus {
+    border-color: #2563EB;
+}
+
+#support-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.primary-button {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin-top: 18px;
+    background: #2563EB;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+
+/* =====================================
+   8. ΔΙΑΔΡΑΣΤΙΚΟΣ ΧΑΡΤΗΣ
+===================================== */
+
+#service-map {
+    width: 100%;
+    height: 430px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+    z-index: 1;
+}
+
+.map-note {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #64748B;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   9. ΟΘΟΝΗ ΕΠΙΒΕΒΑΙΩΣΗΣ
+===================================== */
+
+.success-content {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 24px;
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #DCFCE7;
+    color: #16A34A;
+    border-radius: 50%;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.success-content h1 {
+    font-size: 23px;
+    margin-bottom: 16px;
+}
+
+.success-content p {
+    color: #64748B;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   10. ΚΑΤΩ ΜΠΑΡΑ ΠΛΟΗΓΗΣΗΣ
+===================================== */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    height: 65px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: white;
+    border-top: 1px solid #E2E8F0;
+    z-index: 1000;
+}
+
+.bottom-nav button {
+    background: transparent;
+    border: none;
+    color: #64748B;
+    font-size: 13px;
+    padding: 12px;
+}
+
+
+/* =====================================
+   11. ΠΡΟΣΑΡΜΟΓΗ ΣΕ ΚΙΝΗΤΑ
+===================================== */
+
+@media (max-width: 400px) {
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .page-header h1 {
+        font-size: 22px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <title>IndustriCare | Τεχνική Υποστήριξη</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- 1. ΑΡΧΙΚΗ ΟΘΟΝΗ -->
+
+    <section id="home" class="screen active">
+
+        <header class="hero">
+            <h1>IndustriCare</h1>
+
+            <h2>Η συντήρηση γίνεται απλή.</h2>
+
+            <p>
+                Ολοκληρωμένες λύσεις τεχνικής υποστήριξης
+                και συντήρησης βιομηχανικού εξοπλισμού.
+            </p>
+        </header>
+
+        <main class="content">
+
+            <h2>Καλώς ήρθατε!</h2>
+
+            <p>Πώς μπορούμε να σας εξυπηρετήσουμε σήμερα;</p>
+
+            <button class="main-button" data-screen="services">
+                Υπηρεσίες Συντήρησης
+            </button>
+
+            <button class="main-button primary" data-screen="support">
+                Αίτημα Υποστήριξης
+            </button>
+
+            <button class="main-button" data-screen="map">
+                Σημεία Τεχνικής Εξυπηρέτησης
+            </button>
+
+            <button class="main-button" data-screen="contact">
+                Επικοινωνία
+            </button>
+
+        </main>
+
+        <nav class="bottom-nav">
+            <button data-screen="home">Αρχική</button>
+            <button data-screen="services">Υπηρεσίες</button>
+            <button data-screen="map">Χάρτης</button>
+        </nav>
+
+    </section>
+
+
+    <!-- 2. ΥΠΗΡΕΣΙΕΣ -->
+
+    <section id="services" class="screen">
+
+        <header class="page-header">
+
+            <button class="text-button" data-back>← Πίσω</button>
+
+            <h1>Οι Υπηρεσίες μας</h1>
+
+            <p>Ολοκληρωμένες λύσεις για τον εξοπλισμό σας.</p>
+
+        </header>
+
+        <main class="content">
+
+            <article class="service-card">
+                <h3>Προληπτική Συντήρηση</h3>
+                <p>
+                    Τακτικός έλεγχος και συντήρηση εξοπλισμού
+                    για την αποφυγή βλαβών.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <h3>Επισκευή Εξοπλισμού</h3>
+                <p>
+                    Αποκατάσταση βλαβών και επαναφορά της
+                    ομαλής λειτουργίας των μηχανημάτων.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <h3>Τεχνικός Έλεγχος</h3>
+                <p>
+                    Έλεγχος λειτουργίας και αξιολόγηση
+                    της κατάστασης του εξοπλισμού.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <h3>Έκτακτη Υποστήριξη</h3>
+                <p>
+                    Άμεση τεχνική βοήθεια για απρόβλεπτες
+                    βλάβες και προβλήματα λειτουργίας.
+                </p>
+            </article>
+
+            <button class="primary-button" data-screen="support">
+                Υποβολή Αιτήματος Υποστήριξης
+            </button>
+
+        </main>
+
+        <nav class="bottom-nav">
+            <button data-screen="home">Αρχική</button>
+            <button data-screen="services">Υπηρεσίες</button>
+            <button data-screen="map">Χάρτης</button>
+        </nav>
+
+    </section>
+
+
+    <!-- 3. ΑΙΤΗΜΑ ΥΠΟΣΤΗΡΙΞΗΣ -->
+
+    <section id="support" class="screen">
+
+        <header class="page-header">
+
+            <button class="text-button" data-back>← Πίσω</button>
+
+            <h1>Αίτημα Υποστήριξης</h1>
+
+            <p>
+                Συμπληρώστε τα στοιχεία σας για να σας εξυπηρετήσουμε.
+            </p>
+
+        </header>
+
+        <main class="content">
+
+            <form id="support-form">
+
+                <label for="fullName">Ονοματεπώνυμο</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Εισάγετε το ονοματεπώνυμό σας"
+                    required
+                >
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@email.com"
+                    required
+                >
+
+                <label for="phone">Τηλέφωνο</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Εισάγετε το τηλέφωνό σας"
+                    required
+                >
+
+                <label for="equipment">Τύπος Εξοπλισμού</label>
+                <select id="equipment" name="equipment" required>
+                    <option value="">Επιλέξτε τύπο εξοπλισμού</option>
+                    <option value="Μηχάνημα παραγωγής">Μηχάνημα παραγωγής</option>
+                    <option value="Ηλεκτρολογικός εξοπλισμός">Ηλεκτρολογικός εξοπλισμός</option>
+                    <option value="Μηχανολογικός εξοπλισμός">Μηχανολογικός εξοπλισμός</option>
+                    <option value="Άλλο">Άλλο</option>
+                </select>
+
+                <label for="description">Περιγραφή Προβλήματος</label>
+                <textarea
+                    id="description"
+                    name="description"
+                    placeholder="Περιγράψτε αναλυτικά το πρόβλημα..."
+                    required
+                ></textarea>
+
+                <label for="priority">Προτεραιότητα Αιτήματος</label>
+                <select id="priority" name="priority" required>
+                    <option value="">Επιλέξτε προτεραιότητα</option>
+                    <option value="Χαμηλή">Χαμηλή</option>
+                    <option value="Μεσαία">Μεσαία</option>
+                    <option value="Υψηλή">Υψηλή</option>
+                </select>
+
+                <button type="submit" class="primary-button">
+                    Υποβολή Αιτήματος
+                </button>
+
+            </form>
+
+        </main>
+
+    </section>
+
+
+    <!-- 4. ΧΑΡΤΗΣ -->
+
+    <section id="map" class="screen">
+
+        <header class="page-header">
+
+            <button class="text-button" data-back>← Πίσω</button>
+
+            <h1>Σημεία Εξυπηρέτησης</h1>
+
+            <p>Βρείτε το πλησιέστερο τεχνικό κέντρο.</p>
+
+        </header>
+
+        <main class="content">
+
+            <div id="service-map"></div>
+
+            <p class="map-note">
+                Επιλέξτε ένα σημείο στον χάρτη για να δείτε
+                περισσότερες πληροφορίες.
+            </p>
+
+            <article class="service-card">
+                <h3>Τεχνικό Κέντρο Αθήνας</h3>
+                <p>
+                    Τεχνική εξυπηρέτηση και επισκευές εξοπλισμού.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <h3>Τεχνικό Κέντρο Πειραιά</h3>
+                <p>
+                    Προληπτική συντήρηση και τεχνική διάγνωση.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <h3>Τεχνικό Κέντρο Καλλιθέας</h3>
+                <p>
+                    Έλεγχος εξοπλισμού και άμεση τεχνική υποστήριξη.
+                </p>
+            </article>
+
+            <button class="primary-button" data-screen="support">
+                Υποβολή Αιτήματος Υποστήριξης
+            </button>
+
+        </main>
+
+        <nav class="bottom-nav">
+            <button data-screen="home">Αρχική</button>
+            <button data-screen="services">Υπηρεσίες</button>
+            <button data-screen="map">Χάρτης</button>
+        </nav>
+
+    </section>
+
+
+    <!-- 5. ΕΠΙΚΟΙΝΩΝΙΑ -->
+
+    <section id="contact" class="screen">
+
+        <header class="page-header">
+
+            <button class="text-button" data-back>← Πίσω</button>
+
+            <h1>Επικοινωνία</h1>
+
+            <p>Είμαστε εδώ για να σας βοηθήσουμε.</p>
+
+        </header>
+
+        <main class="content">
+
+            <article class="contact-card">
+                <h3>Τεχνική Υποστήριξη</h3>
+                <p>
+                    Για πληροφορίες σχετικά με τις υπηρεσίες μας
+                    ή για τεχνική βοήθεια, μπορείτε να επικοινωνήσετε
+                    μαζί μας.
+                </p>
+            </article>
+
+            <article class="contact-card">
+                <h3>Email</h3>
+                <p>info@industricare.gr</p>
+            </article>
+
+            <article class="contact-card">
+                <h3>Τηλέφωνο</h3>
+                <p>+30 210 000 0000</p>
+            </article>
+
+            <button class="primary-button" data-screen="support">
+                Αίτημα Υποστήριξης
+            </button>
+
+        </main>
+
+    </section>
+
+
+    <!-- 6. ΕΠΙΒΕΒΑΙΩΣΗ ΥΠΟΒΟΛΗΣ -->
+
+    <section id="success" class="screen">
+
+        <header class="page-header">
+            <h1>Επιτυχής Υποβολή</h1>
+        </header>
+
+        <main class="success-content">
+
+            <div class="success-icon">✓</div>
+
+            <h1>Το αίτημά σας υποβλήθηκε!</h1>
+
+            <p>
+                Ευχαριστούμε για την επικοινωνία.
+                Η ομάδα τεχνικής υποστήριξης θα επικοινωνήσει
+                μαζί σας.
+            </p>
+
+            <button class="primary-button" data-screen="home">
+                Επιστροφή στην Αρχική
+            </button>
+
+        </main>
+
+    </section>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
